@@ -8,6 +8,7 @@ h1 {
 
 .container-fluid {
     background-color:#8288ff
+    paddding-left: 20px;
 
 }
 .nav-link {
@@ -20,7 +21,3 @@ h1 {
     
 }
 
-.header {
-    background-color: #8288ff;
-    padding: 20px 0;
-}
