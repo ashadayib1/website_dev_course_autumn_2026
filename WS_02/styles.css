@@ -70,3 +70,7 @@ input[type="text"], input[type="email"] {
     input[type="submit"]:hover {
       background-color: #45a049;
     }
+
+    .hero-button {
+        background-color:#4b69ff
+    }
