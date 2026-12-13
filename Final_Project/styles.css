@@ -24,3 +24,7 @@ h1 {
     
 }
 
+.hero-container {
+    display: flex;
+    gap: 20px;
+}
