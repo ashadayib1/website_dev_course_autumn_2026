@@ -72,3 +72,53 @@ h1 {
   width: 100%;
   object-fit: cover;
 }
+
+
+.carousel-section {
+  width: 100%;
+  padding: 20px;
+}
+
+.carousel-header {
+  margin-bottom: 20px;
+}
+
+.carousel {
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 1rem;
+}
+
+.carousel-item {
+  flex: 0 0 calc((100% - 2rem) / 3);
+  scroll-snap-align: start;
+  min-width: 0;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .carousel-item {
+    flex-basis: calc((100% - 1rem) / 2);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .carousel-item {
+    flex-basis: 100%;
+  }
+}
